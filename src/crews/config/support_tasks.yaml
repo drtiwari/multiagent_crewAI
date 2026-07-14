@@ -1,0 +1,19 @@
+inquiry_resolution:
+  description: >
+    {customer} just reached out with a super important ask:
+    {inquiry}
+
+    {person} from {customer} is the one that reached out.
+    Make sure to use everything you know to provide the best support possible.
+    You must strive to provide a complete and accurate response to the customer's inquiry.
+  expected_output: >
+    A detailed, comprehensive response to the customer's inquiry,
+    leaving no questions unanswered, and maintain a helpful and friendly
+    tone throughout.
+
+quality_assurance:
+  description: >
+    Review the support response generated for {customer}'s inquiry.
+    Ensure that it is fully accurate, polite, helpful, and free of typos or errors.
+  expected_output: >
+    A finalized, polished support response, ready to be sent to the customer.

@@ -1,0 +1,7 @@
+crewai[litellm]
+crewai_tools
+langchain_community
+mypy
+ddgs
+types-requests
+markitdown[all]

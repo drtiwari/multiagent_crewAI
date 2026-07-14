@@ -1,0 +1,7 @@
+{
+    "stock_selection": "RELIANCE",
+    "initial_capital": "1000",
+    "risk_tolerance": "Medium",
+    "trading_strategy_preference": "Short-Term Trading",
+    "news_impact_consideration": true
+}

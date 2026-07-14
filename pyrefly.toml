@@ -1,0 +1,8 @@
+# Pyrefly configuration file
+# For more options and information: https://pyrefly.org/
+
+project_includes = ["src", "main.py"]
+python_version = "3.11"
+python_interpreter = ".venv/Scripts/python.exe"
+search_path = ["."]
+disable_search_path_heuristics = true

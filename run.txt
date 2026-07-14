@@ -1,0 +1,8 @@
+# 1. Enable UTF-8 encoding in PowerShell
+$env:PYTHONUTF8=1
+
+# 2. Run the Blog Crew
+.venv\Scripts\python main.py blog
+
+# 3. Run the Support Crew
+.venv\Scripts\python main.py support
